@@ -1,8 +1,8 @@
 # Herkansing Wiki Maks Breijer
 
-## Prototyping
+## 1. Prototyping
 
-## Vakkundig ontwerpen 
+## 2. Vakkundig ontwerpen 
 
 ### Linter installeren.
 
