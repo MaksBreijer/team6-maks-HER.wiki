@@ -21,7 +21,7 @@ Nadat te hebben geïnstalleerd deed ik weer npx eslin en toen kreeg ik deze erro
 
 Aangezien ik een fork had aangemaakt moest ik even een nieuwe .env inloggen toen deed alles het weer.
 
-<img width="400" alt="Scherm­afbeelding 2025-04-07 om 17 26 19" src="https://github.com/user-attachments/assets/ad18f0b5-77f9-4fb0-b526-7b8a90579758" />
+<img width="600" alt="Scherm­afbeelding 2025-04-07 om 17 26 19" src="https://github.com/user-attachments/assets/ad18f0b5-77f9-4fb0-b526-7b8a90579758" />
 
 Toen kwam deze error. toen dit nog een keer gedaan: npm install eslint --save-dev
 
