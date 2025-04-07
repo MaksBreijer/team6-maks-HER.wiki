@@ -2,6 +2,8 @@
 
 ## 1. Prototyping
 
+### Orienteren en Begrijpen
+
 ## 2. Vakkundig ontwerpen 
 
 ### Linter installeren.
