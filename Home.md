@@ -34,12 +34,8 @@ hierdoor geeft hij geen undefined error aan aangezien die er wel is in de
 omdat ik een externe bibliotheek zoals Swiper voor sliders of List voor lijstmanipulatie gebruik, maar je importeert deze misschien niet op de traditionele manier (bijvoorbeeld via een script-tag in je HTML).
  Door ze als volgt in je ESLint-config te zetten:
   
-  globals.browser,
-        // Voeg hier extra globals toe als Swiper, List en error
-        Swiper: "readonly",
-        List: "readonly",
-        error: "readonly"
-      }
+<img width="207" alt="Scherm­afbeelding 2025-04-07 om 17 29 11" src="https://github.com/user-attachments/assets/f1721b80-c075-4606-af43-8d8840220b8a" />
+
 
 vertel je ESLint: "Deze variabelen bestaan wel, maar verander ze niet." Dit voorkomt fouten dat deze variabelen niet gedefinieerd zijn, terwijl je er zeker van bent dat ze in de runtime aanwezig zijn. dus als ik ze ga checken krijg ik hierdoor geen error . zoals hier onder dus als je hem in de readonly zet geeft hij geen error
 
