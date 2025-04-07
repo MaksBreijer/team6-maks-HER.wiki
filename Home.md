@@ -6,7 +6,7 @@
 
 ### Linter installeren.
 
-Linter was al geïnstalleerd alleen ik wilde het nu ook toepassen op me java script dus ik ging kijken of dat werkt. 
+De linter was al geïnstalleerd, maar ik wilde deze nu specifiek toepassen op mijn JavaScript-bestanden om te controleren of alles goed werkte en of ik de juiste configuratie had. Daarom besloot ik te testen of de linter ook effectief mijn JavaScript-code zou controleren en eventuele fouten of inconsistenties zou opsporen.
 
 ik voerde ‘’npx eslint .’’ uit en deze gaf een error
 ik heb moest toen het pakket Globals uitvoeren om deze te laten werken. 
