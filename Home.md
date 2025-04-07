@@ -4,7 +4,7 @@
 
 ## Vakkundig ontwerpen 
 
-## Linter installeren.
+### Linter installeren.
 
 Linter was al geïnstalleerd alleen ik wilde het nu ook toepassen op me java script dus ik ging kijken of dat werkt. 
 
@@ -33,12 +33,13 @@ hierdoor geeft hij geen undefined error aan aangezien die er wel is in de
 
 omdat ik een externe bibliotheek zoals Swiper voor sliders of List voor lijstmanipulatie gebruik, maar je importeert deze misschien niet op de traditionele manier (bijvoorbeeld via een script-tag in je HTML).
  Door ze als volgt in je ESLint-config te zetten:
-
-globals: {
-  Swiper: "readonly",
-  List: "readonly",
-  error: "readonly"
-}
+  
+  globals.browser,
+        // Voeg hier extra globals toe als Swiper, List en error
+        Swiper: "readonly",
+        List: "readonly",
+        error: "readonly"
+      }
 
 vertel je ESLint: "Deze variabelen bestaan wel, maar verander ze niet." Dit voorkomt fouten dat deze variabelen niet gedefinieerd zijn, terwijl je er zeker van bent dat ze in de runtime aanwezig zijn. dus als ik ze ga checken krijg ik hierdoor geen error . zoals hier onder dus als je hem in de readonly zet geeft hij geen error
 
