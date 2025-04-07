@@ -43,6 +43,6 @@ vertel je ESLint: "Deze variabelen bestaan wel, maar verander ze niet." Dit voor
 
 <img width="500" alt="Scherm­afbeelding 2025-04-07 om 17 27 21" src="https://github.com/user-attachments/assets/09a30f28-751c-48ce-9db9-a84dde3921ba" />
 
- Nu als ik npx eslint . doe dan krijg ik geen **errors** meer. door readonly denk het systeem niet meer dat het ongedefinieerd is. 
+Eerst ben ik de website van https://eslint.org/docs/latest/use/getting-started (via DLO) gaan raadplegen om te begrijpen hoe je een linter installeert en hoe je ermee werkt. Nadat ik meerdere keren de NPX-opdrachten had gecontroleerd en tegen verschillende errors aanliep, werkte ik samen met ChatGPT om de oorzaken van de fouten te achterhalen. Uiteindelijk ontdekte ik dat de fouten veroorzaakt werden doordat bepaalde variabelen niet als gedefinieerd werden herkend. Door de oplossing met "readonly" toe te passen, zorgde ik ervoor dat het systeem deze variabelen niet meer als ongedefinieerd beschouwde, waardoor de errors verdwenen.
 
 
