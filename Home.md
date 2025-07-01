@@ -45,4 +45,5 @@ vertel je ESLint: "Deze variabelen bestaan wel, maar verander ze niet." Dit voor
 
 Eerst ben ik de website van https://eslint.org/docs/latest/use/getting-started (via DLO) gaan raadplegen om te begrijpen hoe je een linter installeert en hoe je ermee werkt. Nadat ik meerdere keren de NPX-opdrachten had gecontroleerd en tegen verschillende errors aanliep, werkte ik samen met ChatGPT om de oorzaken van de fouten te achterhalen. Uiteindelijk ontdekte ik dat de fouten veroorzaakt werden doordat bepaalde variabelen niet als gedefinieerd werden herkend. Door de oplossing met "readonly" toe te passen, zorgde ik ervoor dat het systeem deze variabelen niet meer als ongedefinieerd beschouwde, waardoor de errors verdwenen.
 
+<img width="500" alt="Screenshot 2025-06-18 at 21 44 06" src="https://github.com/user-attachments/assets/3fe79ff2-50a4-4be7-b256-81646b0cc8d8" />
 
